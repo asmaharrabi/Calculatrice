@@ -17,7 +17,7 @@ public class Operation {
     }
    public static double division(int a, int b) {
         if (b == 0) {
-            System.out.println("Erreur : division par zéro !");
+            System.out.println("Erreur : division par zéro !!!!!!");
             return 0; // ou tu peux lever une exception si tu préfères
         }
         return (double) a / b;
