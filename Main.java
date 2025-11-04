@@ -1,24 +1,18 @@
 public class Main {
     public static void main(String[] args) {
-        int a = 2;
-        int b = 3;
+        int a = 5;
 
-        // Affichage d'un message de bienvenue
+        // Test 1 : b différent de 0
+        int b1 = 3;
         System.out.println("Bienvenue");
+        double resultDiv1 = Operation.division(a, b1);
+        System.out.println(a + " / " + b1 + " = " + resultDiv1);
 
-        // Appel des méthodes de Operation
-        int resultMult = Operation.multiplication(a, b);
-        int resultSub = Operation.soustraction(a, b);
-        int resultAdd = Operation.addition(a, b);
-        double resultDiv = Operation.division(a, b); // Test de la division
+        // Test 2 : b = 0 pour vérifier la protection
+        int b2 = 0;
+        double resultDiv2 = Operation.division(a, b2);
+        System.out.println(a + " / " + b2 + " = " + resultDiv2);
 
-        // Affichage des résultats
-        System.out.println(a + " * " + b + " = " + resultMult);
-        System.out.println(a + " - " + b + " = " + resultSub);
-        System.out.println(a + " + " + b + " = " + resultAdd);
-        System.out.println(a + " / " + b + " = " + resultDiv);
-
-        // Affichage d'un message de fin
         System.out.println("Au revoir");
     }
 }
