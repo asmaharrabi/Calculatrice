@@ -14,6 +14,7 @@ public class Main {
         System.out.println(a + " / " + b2 + " = " + resultDiv2);
 
         System.out.println("Au revoir");
+        System.out.println("Bonsoir");  // ← ajouté
     }
 }
 
